@@ -10,3 +10,12 @@ Käyttöjärjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saati
 | User name | villes |
 | User password | Q2werty |
 | Desktop Environment | Gnome |
+
+## VMWare Tools
+VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin open VM Tools.
+
+```
+apt-get update
+apt-get install open-vm-tools
+```
+ 
