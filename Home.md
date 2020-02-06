@@ -18,4 +18,5 @@ VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tä
 apt-get update
 apt-get install open-vm-tools
 ```
-# EDB PostgreSQL 
+# EDB PostgreSQL
+ 
