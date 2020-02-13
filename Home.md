@@ -53,6 +53,6 @@ deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 Tiedosto tallennetaan ja suljetaan nano-editori. Web-palvelimen ja pääkäyttötyökalun asennus käynnistetään komennolla:
 ```
 apt-get update
-# apt-get install pgadmin4  pgadmin4-apache2
+apt-get install pgadmin4  pgadmin4-apache2
 ```
  
