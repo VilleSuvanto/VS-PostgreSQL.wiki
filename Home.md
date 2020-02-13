@@ -25,8 +25,8 @@ Koneeseen asennettiin PostgreSGL versio 11 jakelun viralleseta repositoriosta.
 apt-get updeate 
 apt-get install postresql-11
 ```
-## Pääkäyttäjänn määrittely
-Asennus ei luo pääkäyttäjälle salasanaa. se määritellän seuraavasti.
+## Pääkäyttäjän määrittely
+Asennus ei luo pääkäyttäjälle`postgres` salasanaa. se määritellän seuraavasti.
 ```
 su
 su - postgres
