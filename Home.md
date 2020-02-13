@@ -7,9 +7,9 @@ Käyttöjärjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saati
 | Super user | root |
 | Super user password | Q2werty |
 | User full name | Ville Suvanto |
-| User name | villes |
+| User name | ville |
 | User password | Q2werty |
-| Desktop Environment | Gnome |
+| Desktop Environment | KDE-Plasma |
 
 ## VMWare Tools
 VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin open VM Tools.
