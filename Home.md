@@ -19,4 +19,10 @@ apt-get update
 apt-get install open-vm-tools
 ```
 # EDB PostgreSQL
+Koneeseen asennettiin PostgreSGL versio 11 jakelun viralleseta repositoriosta.
+
+```
+apt-get updeate 
+apt-get install postresql-11
+```
  
