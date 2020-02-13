@@ -25,4 +25,34 @@ Koneeseen asennettiin PostgreSGL versio 11 jakelun viralleseta repositoriosta.
 apt-get updeate 
 apt-get install postresql-11
 ```
+## Pääkäyttäjänn määrittely
+Asennus ei luo pääkäyttäjälle salasanaa. se määritellän seuraavasti.
+```
+su
+su - postgres
+psql -c "alter user postgres with password 'password'"
+ALTER ROLE
+```
+## PGadmin 4 pääkäyttötyökalu
+Pääkäyttötoimia varten koneeseen asennettiin Pgamin 4 sekä apache 2 wed-palvelin.
+
+Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liityvät salausavaimet:
+```
+su
+apt-get install curl ca-certificates gnupg
+curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+```
+Lisäyksen jälkeen muokataan 'pgdg.list* -tiedostoa komennolla:
+```
+nano /etc/apt/sources.list.d/pgdg.list
+```
+Tiedostoon lisätään rivi:
+```
+deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
+```
+Tiedosto tallennetaan ja suljetaan nano-editori. Web-palvelimen ja pääkäyttötyökalun asennus käynnistetään komennolla:
+```
+apt-get update
+# apt-get install pgadmin4  pgadmin4-apache2
+```
  
