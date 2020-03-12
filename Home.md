@@ -59,6 +59,6 @@ apt-get install pgadmin4  pgadmin4-apache2
 Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGis-laajennuksen asentamisen.
 ```
 apt-get update
-apt- install postgis postgresql-11-postgis-2.5
+apt install postgis postgresql-11-postgis-2.5
 ```
  
