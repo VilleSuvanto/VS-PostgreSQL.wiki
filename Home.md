@@ -1,4 +1,4 @@
-# Peruskäyttöjärjestelmän asennus
+## ## # Peruskäyttöjärjestelmän asennus
 Käyttöjärjestelmänä on Debian 10.2. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
@@ -54,5 +54,11 @@ Tiedosto tallennetaan ja suljetaan nano-editori. Web-palvelimen ja pääkäyttö
 ```
 apt-get update
 apt-get install pgadmin4  pgadmin4-apache2
+```
+## PostGis -paikkatietolaajennus
+Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGis-laajennuksen asentamisen.
+```
+apt-get update
+apt- install postgis postgresql-11-postgis-2.5
 ```
  
