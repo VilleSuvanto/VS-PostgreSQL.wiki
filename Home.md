@@ -31,9 +31,16 @@ Tietokantapalvelimen asennushakemisto `usr/share/postgresql/11/`
 Asetusten hakemisto on `etc/postgresql/11/main/`
 
 Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä `pg_hba.conf`-tiedostoon seuraavat rivit.
-
+```
 # Allow local area network connections to all databases
 host	all				all				192.168.222.0/24		md5
+```
+Palvelimen varsinainen verkkokortti otetaan käyttöön `pastgresql.conf`-tiedostossa.
+
+Jakelun versiossa ainoastaan loopback-osoite on käytössä. Tiedostoon lisätään rivi.
+```
+listen-addresses = '*'
+``` 
 
 ## Pääkäyttäjän määrittely
 Asennus ei luo pääkäyttäjälle`postgres` salasanaa. se määritellän seuraavasti.
