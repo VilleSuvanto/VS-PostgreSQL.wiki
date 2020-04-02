@@ -18,6 +18,12 @@ VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tä
 apt-get update
 apt-get install open-vm-tools
 ```
+## Sudoers-ryhmän päivitys 
+Oma käyttäjätunnus lisättiin super user käyttäjiin
+```
+su -l
+usermod -aG sudo ville
+```
 # EDB PostgreSQL
 Koneeseen asennettiin PostgreSGL versio 11 jakelun viralleseta repositoriosta.
 
